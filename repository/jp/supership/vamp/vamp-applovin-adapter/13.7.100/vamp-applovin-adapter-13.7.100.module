@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.supership.vamp",
+    "module": "vamp-applovin-adapter",
+    "version": "13.7.100",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "vamp-applovin-adapter-13.7.100.aar",
+          "url": "vamp-applovin-adapter-13.7.100.aar",
+          "size": 13321,
+          "sha512": "f46e4bc2fcf9d591c88d4cca7278e23ba6c4534857172570ccdd7a10e54452ef9bda1b3c086473f678579c39548b8e6e77eb07455f200c08117b502c1eff315e",
+          "sha256": "8fe8f89c50ce92b2174ce6cc35de850548c9c6c9933b3e32d2229a5b02e2adfa",
+          "sha1": "acee777b1087da104c1b22d19e6be9026b1d6156",
+          "md5": "bd2620690c2a03a4599e22295965aedc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.applovin",
+          "module": "applovin-sdk",
+          "version": {
+            "requires": "13.7.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vamp-applovin-adapter-13.7.100.aar",
+          "url": "vamp-applovin-adapter-13.7.100.aar",
+          "size": 13321,
+          "sha512": "f46e4bc2fcf9d591c88d4cca7278e23ba6c4534857172570ccdd7a10e54452ef9bda1b3c086473f678579c39548b8e6e77eb07455f200c08117b502c1eff315e",
+          "sha256": "8fe8f89c50ce92b2174ce6cc35de850548c9c6c9933b3e32d2229a5b02e2adfa",
+          "sha1": "acee777b1087da104c1b22d19e6be9026b1d6156",
+          "md5": "bd2620690c2a03a4599e22295965aedc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vamp-applovin-adapter-13.7.100-sources.jar",
+          "url": "vamp-applovin-adapter-13.7.100-sources.jar",
+          "size": 6800,
+          "sha512": "3e19bfffaf2c4ebaf8d352217d97d6bc2855570ab4ccb0661ae45ff40fe5d5362a9c0794edaeab9fecc3d54e95e2b5dc13153c37f33a6c773551b3a8095a18fa",
+          "sha256": "676947a5a666870aee4000df649c7451294ab4c504e61db14b55fb0b6efaae99",
+          "sha1": "f39c7fbd2de799610e7887f0a2524302e4c6ea8e",
+          "md5": "fb0062262d53a5d59d2a8e2eb599e888"
+        }
+      ]
+    }
+  ]
+}
