@@ -1,0 +1,108 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.supership.vamp",
+    "module": "vamp-pangle-adapter",
+    "version": "8.5.300",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "vamp-pangle-adapter-8.5.300.aar",
+          "url": "vamp-pangle-adapter-8.5.300.aar",
+          "size": 22369,
+          "sha512": "e1ff2ba0b2a0daa8ca3d6178fcee1599773c9138e4580ced1c7d89a9c1da8b77be6a3946c43fa661c6c696a04349e68ebd97400e2957943d1b98fd7e81b34e4d",
+          "sha256": "32ce951e3eaccac7a8607635ecfcf0fbc497ededf85b3ae6cc39032917d0fe15",
+          "sha1": "5f888c2f853522191f1201b9caa1228e16891d71",
+          "md5": "0f21c9189bca0083d115a524fa31554c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "pag-sdk",
+          "version": {
+            "requires": "8.5.0.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vamp-pangle-adapter-8.5.300.aar",
+          "url": "vamp-pangle-adapter-8.5.300.aar",
+          "size": 22369,
+          "sha512": "e1ff2ba0b2a0daa8ca3d6178fcee1599773c9138e4580ced1c7d89a9c1da8b77be6a3946c43fa661c6c696a04349e68ebd97400e2957943d1b98fd7e81b34e4d",
+          "sha256": "32ce951e3eaccac7a8607635ecfcf0fbc497ededf85b3ae6cc39032917d0fe15",
+          "sha1": "5f888c2f853522191f1201b9caa1228e16891d71",
+          "md5": "0f21c9189bca0083d115a524fa31554c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vamp-pangle-adapter-8.5.300-sources.jar",
+          "url": "vamp-pangle-adapter-8.5.300-sources.jar",
+          "size": 15730,
+          "sha512": "8ed21cd76e30c704e7f4fdf123419214899cda894336d9c4186047325102b58cb817758bb52c97dc2abbe1a7e1e701450d43731b54a4294375e8231df549e948",
+          "sha256": "312e9221c3a5e3eca302fb9e28efa7b050ce4d6a4002991745d9cce43d24463a",
+          "sha1": "83b74ee72b5ca613d7983a8d784ee14f3a70fe10",
+          "md5": "09900cd2d7d02eea76a92a365ff3f568"
+        }
+      ]
+    }
+  ]
+}
