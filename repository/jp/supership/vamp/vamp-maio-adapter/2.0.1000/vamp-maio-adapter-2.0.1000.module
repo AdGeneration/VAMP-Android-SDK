@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.supership.vamp",
+    "module": "vamp-maio-adapter",
+    "version": "2.0.1000",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vamp-maio-adapter-2.0.1000.aar",
+          "url": "vamp-maio-adapter-2.0.1000.aar",
+          "size": 11338,
+          "sha512": "83417c7178e5b930f4fca58af186a0574a232f65164f0f292c63443f6f43d6e50c4a80276bfbc8c2cde99fc1906974a3c2d32a54b757e9c8af88ec2b9ef78c2a",
+          "sha256": "238eb962eed213094617e0890732603d6568a7d1faae60f8b1ba984ffb7e5f41",
+          "sha1": "b9914c997c35291859849eea92d1f998b6f51e17",
+          "md5": "14e62f6063e9f7e4430e2c96eae78053"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.maio",
+          "module": "android-sdk-v2",
+          "version": {
+            "requires": "2.0.10"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ],
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "android-sdk-v2",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vamp-maio-adapter-2.0.1000.aar",
+          "url": "vamp-maio-adapter-2.0.1000.aar",
+          "size": 11338,
+          "sha512": "83417c7178e5b930f4fca58af186a0574a232f65164f0f292c63443f6f43d6e50c4a80276bfbc8c2cde99fc1906974a3c2d32a54b757e9c8af88ec2b9ef78c2a",
+          "sha256": "238eb962eed213094617e0890732603d6568a7d1faae60f8b1ba984ffb7e5f41",
+          "sha1": "b9914c997c35291859849eea92d1f998b6f51e17",
+          "md5": "14e62f6063e9f7e4430e2c96eae78053"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vamp-maio-adapter-2.0.1000-sources.jar",
+          "url": "vamp-maio-adapter-2.0.1000-sources.jar",
+          "size": 7426,
+          "sha512": "fca44cbfbf018e5cb26e9345e3b4104b7dfcd846a51f0d67c6b85b68de944a93c2aacc9f11086733519125d28294ebdad01d14245dfe6b3f45725d5a2a68f76d",
+          "sha256": "dc1c698bc22d8b647ef4ea1669f858fd5f364c5a4fb09dccaab41bb844913956",
+          "sha1": "d97542b170d81f633fa3177ef476405c2f818b8a",
+          "md5": "673822f9ee2e00cc936cee1cf77522e8"
+        }
+      ]
+    }
+  ]
+}
