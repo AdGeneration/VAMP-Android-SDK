@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.supership.vamp",
+    "module": "vamp-admob-adapter",
+    "version": "25.6.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "vamp-admob-adapter-25.6.0.aar",
+          "url": "vamp-admob-adapter-25.6.0.aar",
+          "size": 16105,
+          "sha512": "b530fe5a52f9c8f5f3a6110a91ed14112d5cfec0fadf1d32ce718b4c1da45efd20e9016b530da28c93e9d1c72b585522c2cfddbee5c6ccf29dc0d1dcc130771d",
+          "sha256": "419464d1b744076d089396a71d0e67db0f2a5fdad725866d5d8f4c4522d182d9",
+          "sha1": "86dce2caa654752b0d516c3b5a8e5d7620bc38b8",
+          "md5": "544f828c37e9f807bb2bba91a26df2ad"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads",
+          "version": {
+            "requires": "25.6.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.6.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "vamp-admob-adapter-25.6.0.aar",
+          "url": "vamp-admob-adapter-25.6.0.aar",
+          "size": 16105,
+          "sha512": "b530fe5a52f9c8f5f3a6110a91ed14112d5cfec0fadf1d32ce718b4c1da45efd20e9016b530da28c93e9d1c72b585522c2cfddbee5c6ccf29dc0d1dcc130771d",
+          "sha256": "419464d1b744076d089396a71d0e67db0f2a5fdad725866d5d8f4c4522d182d9",
+          "sha1": "86dce2caa654752b0d516c3b5a8e5d7620bc38b8",
+          "md5": "544f828c37e9f807bb2bba91a26df2ad"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "vamp-admob-adapter-25.6.0-sources.jar",
+          "url": "vamp-admob-adapter-25.6.0-sources.jar",
+          "size": 8785,
+          "sha512": "69cdcd2937c8117c891427b4f7faedb13d545be46b6065073e12bf06cd4c3dd326f680d15f9fa2b717e3b43e58a8614faf492520bbaead9e9da0e11d753696aa",
+          "sha256": "1c6b540908e29c1156118e5545892f4085553e5f16af5df55e5b8f45409a96f9",
+          "sha1": "7c23a1147eafdf67debd4f3b00f2b6150af44cae",
+          "md5": "e228a64b3006b7bc6c96758108c5a6f5"
+        }
+      ]
+    }
+  ]
+}
