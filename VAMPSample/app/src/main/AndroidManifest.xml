@@ -8,7 +8,7 @@
          API 23〜25 端末では AppLovin 経路はサポート外（isSupported() が API 26 以上のみ true）、
          API 23 端末では AdMob 経路もサポート外（isSupported() が API 24 以上のみ true）。
          LINEAds SDK 3.2.0 以降も minSdk 24 を要求し、API 23 端末では LINEAds 経路もサポート外（isSupported() が API 24 以上のみ true） -->
-    <uses-sdk tools:overrideLibrary="com.applovin.sdk,jp.supership.vamp.mediation.applovin,com.google.android.gms.ads.impl,com.google.android.gms.ads,jp.supership.vamp.mediation.admob,com.five_corp.ad,jp.supership.vamp.mediation.lineads" />
+    <uses-sdk tools:overrideLibrary="com.applovin.sdk,jp.supership.vamp.mediation.applovin,com.google.android.gms.ads.impl,com.google.android.gms.ads,jp.supership.vamp.mediation.admob,com.five_corp.ad,jp.supership.vamp.mediation.lineads,com.google.android.play.core.hsdp" />
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
